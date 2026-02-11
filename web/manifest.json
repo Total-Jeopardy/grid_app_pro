@@ -1,6 +1,6 @@
 {
-    "name": "sly_killer_template",
-    "short_name": "sly_killer_template",
+    "name": "grid_master",
+    "short_name": "grid_master",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

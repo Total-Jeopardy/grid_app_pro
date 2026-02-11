@@ -1,6 +1,6 @@
-import 'package:sly_killer_template/core/network/request/api_request.dart';
-import 'package:sly_killer_template/core/network/response/raw_api_response.dart';
-import 'package:sly_killer_template/core/network/transport/network_transport.dart';
+import 'package:grid_master/core/network/request/api_request.dart';
+import 'package:grid_master/core/network/response/raw_api_response.dart';
+import 'package:grid_master/core/network/transport/network_transport.dart';
 
 typedef RouteKey = String; // e.g. "GET:/users"
 

@@ -1,4 +1,4 @@
-import 'package:sly_killer_template/core/repository/repository_executor.dart';
+import 'package:grid_master/core/repository/repository_executor.dart';
 
 import '../../../../core/network/request/api_request.dart';
 import '../../../../core/result/api_result/result.dart';

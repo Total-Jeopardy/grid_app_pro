@@ -1,7 +1,7 @@
 // ignore_for_file: unintended_html_in_doc_comment, duplicate_ignore
 
 import 'package:flutter_riverpod/legacy.dart' show StateNotifier;
-import 'package:sly_killer_template/core/presentation/ui_state.dart/ui_message.dart';
+import 'package:grid_master/core/presentation/ui_state.dart/ui_message.dart';
 
 import '../../result/api_result/result.dart';
 import 'async_state.dart';

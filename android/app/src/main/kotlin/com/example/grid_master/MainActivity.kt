@@ -1,4 +1,4 @@
-package com.example.sly_killer_template
+package com.example.grid_master
 
 import io.flutter.embedding.android.FlutterActivity
 

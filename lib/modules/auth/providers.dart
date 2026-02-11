@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:sly_killer_template/core/network/auth/auth_state/auth_session_controller.dart';
-import 'package:sly_killer_template/core/repository/repository_executor.dart';
+import 'package:grid_master/core/network/auth/auth_state/auth_session_controller.dart';
+import 'package:grid_master/core/repository/repository_executor.dart';
 
 import '../../core/network/network_providers.dart';
 import '../../core/network/auth/token_store/token_store.dart';

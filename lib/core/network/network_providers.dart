@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
-import 'package:sly_killer_template/core/network/auth/token_store/secure_token_store.dart';
-import 'package:sly_killer_template/core/network/interceptors/logging_interceptor.dart';
-import 'package:sly_killer_template/core/repository/repository_executor.dart';
-import 'package:sly_killer_template/core/utils/logger/logger_providers.dart';
+import 'package:grid_master/core/network/auth/token_store/secure_token_store.dart';
+import 'package:grid_master/core/network/interceptors/logging_interceptor.dart';
+import 'package:grid_master/core/repository/repository_executor.dart';
+import 'package:grid_master/core/utils/logger/logger_providers.dart';
 
 import '../config/app_config/app_config.dart';
 import '../config/env/env.dart';

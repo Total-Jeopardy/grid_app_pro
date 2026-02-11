@@ -1,4 +1,4 @@
-import 'package:sly_killer_template/core/network/auth/auth_state/auth_session_controller.dart';
+import 'package:grid_master/core/network/auth/auth_state/auth_session_controller.dart';
 
 import '../../../../core/network/auth/auth_state/token_pair.dart';
 import '../../../../core/network/auth/token_store/token_store.dart';
