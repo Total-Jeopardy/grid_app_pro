@@ -27,7 +27,7 @@ class GridCell extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final backgroundColor = isSelected
-        ? GridUiStyles.selectedHighlightColor
+        ? (isSpecialColumn ? GridUiStyles.specialHighlightColor : GridUiStyles.selectedHighlightColor)
         : isHighlighted
             ? (isSpecialHighlight ? GridUiStyles.specialHighlightColor : GridUiStyles.highlightColor)
             : isSpecialColumn
@@ -49,7 +49,7 @@ class GridCell extends StatelessWidget {
         alignment: Alignment.center,
         child: Text(
           value?.toString() ?? '',
-          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
         ),
       ),
     );

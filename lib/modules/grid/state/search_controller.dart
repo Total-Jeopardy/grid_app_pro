@@ -78,7 +78,8 @@ class GridSearchController extends Notifier<GridSearchState> {
         final value = entry.value;
         final address = entry.key;
         final key = cellKey(address.row, address.col);
-        final matchesGeneral = generalValues.contains(value);
+        final matchesGeneral =
+            !isSpecialColumn(address.col) && generalValues.contains(value);
         final matchesSpecial = specialSlotValue != null &&
             isSpecialColumn(address.col) &&
             value == specialSlotValue;

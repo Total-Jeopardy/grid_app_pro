@@ -216,7 +216,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                   height: 54,
                   child: ElevatedButton(
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: GridUiStyles.searchButtonColor,
+                      backgroundColor: GridUiStyles.successTextColor,
+                      foregroundColor: Colors.white,
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(14),
                       ),

@@ -17,7 +17,7 @@ class GridUiStyles {
   static const Color specialColumnColor = Color(0xFFFFF4F4);
   static const Color highlightColor = Color(0xFFD4F3E4);
   static const Color selectedHighlightColor = Color(0xFF9DE0B6);
-  static const Color specialHighlightColor = Color(0xFFFFCFCF);
+  static const Color specialHighlightColor = Color(0xFFFF4D4D);
   static const double cellWidth = 25;
   static const double cellHeight = 25;
   static const double slotSize = 48;
